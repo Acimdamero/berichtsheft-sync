@@ -1,0 +1,36 @@
+{
+  "areas": [
+    {
+      "code": "BRF",
+      "name_de": "Frühstück / Restaurant",
+      "keywords": ["buffet", "frühstück", "breakfast", "gäste begrüßen"],
+      "default_activities_de": [
+        "Frühstücksservice und Buffetbetreuung"
+      ]
+    },
+    {
+      "code": "Housekeeping",
+      "name_de": "Housekeeping",
+      "keywords": ["zimmer", "housekeeping", "bett", "reinigung"],
+      "default_activities_de": [
+        "Zimmerreinigung nach Standard"
+      ]
+    },
+    {
+      "code": "Tagungen",
+      "name_de": "Tagung / MEP",
+      "keywords": ["tagung", "coffee", "konferenz", "mep", "pausen"],
+      "default_activities_de": [
+        "Tagungsbetreuung und Pausenversorgung"
+      ]
+    },
+    {
+      "code": "Schule",
+      "name_de": "Berufsschule",
+      "keywords": ["schule", "unterricht"],
+      "default_activities_de": [
+        "Berufsschulunterricht"
+      ]
+    }
+  ]
+}
